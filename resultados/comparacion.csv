@@ -1,0 +1,4 @@
+Modelo,Parámetros totales,Parámetros entrenables,Mejor época,Pérdida val.,Exactitud val.,Exactitud prueba,Precisión macro,Recall macro,F1 macro,Tiempo total (min),Tiempo/época (s),Memoria pico GPU (MB)
+T1 Bat2Web,186466,186466,10,1.0292,0.7267,0.6834,0.7457,0.7085,0.7063,52.9751,158.9253,1396.5215
+T2 ResNet personalizada,701578,701578,8,0.9372,0.7525,0.7455,0.7893,0.751,0.7563,54.3449,181.1495,1383.3716
+T3 ResNet34 ESC-50,21283530,19941898,8,0.8205,0.7917,0.8136,0.8546,0.8169,0.8265,19.6486,65.4953,460.4033

@@ -1,0 +1,46 @@
+clase,precision,recall,f1-score,support
+air_conditioner,0.762,0.480,0.589,100
+car_horn,0.900,0.818,0.857,33
+children_playing,0.846,0.440,0.579,100
+dog_bark,0.467,0.850,0.603,100
+drilling,0.545,0.670,0.601,100
+engine_idling,0.753,0.688,0.719,93
+gun_shot,0.833,0.938,0.882,32
+jackhammer,0.740,0.979,0.843,96
+siren,0.692,0.542,0.608,83
+street_music,0.919,0.680,0.782,100
+accuracy,,,0.683,837
+macro avg,0.746,0.709,0.706,837
+weighted avg,0.727,0.683,0.681,837
+
+
+clase,precision,recall,f1-score,support
+air_conditioner,0.822,0.600,0.694,100
+car_horn,0.958,0.697,0.807,33
+children_playing,0.546,0.830,0.659,100
+dog_bark,0.772,0.610,0.682,100
+drilling,0.683,0.860,0.761,100
+engine_idling,0.909,0.753,0.824,93
+gun_shot,0.784,0.906,0.841,32
+jackhammer,0.705,0.896,0.789,96
+siren,0.857,0.578,0.691,83
+street_music,0.857,0.780,0.817,100
+accuracy,,,0.746,837
+macro avg,0.789,0.751,0.756,837
+weighted avg,0.774,0.746,0.746,837
+
+
+clase,precision,recall,f1-score,support
+air_conditioner,0.821,0.780,0.800,100
+car_horn,0.960,0.727,0.828,33
+children_playing,0.583,0.910,0.711,100
+dog_bark,0.957,0.660,0.781,100
+drilling,0.918,0.780,0.843,100
+engine_idling,0.911,0.882,0.896,93
+gun_shot,0.969,0.969,0.969,32
+jackhammer,0.920,0.958,0.939,96
+siren,0.764,0.663,0.710,83
+street_music,0.743,0.840,0.789,100
+accuracy,,,0.814,837
+macro avg,0.855,0.817,0.826,837
+weighted avg,0.838,0.814,0.816,837
